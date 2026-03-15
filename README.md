@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy Jorge Canales
 
-<!--
-**Jorge-Canales/Jorge-Canales** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de Ciencias Computacionales interesado en el desarrollo de software, análisis de datos y automatización.
 
-Here are some ideas to get you started:
+## Intereses
+- Desarrollo de aplicaciones
+- Python
+- Ciencia de datos
+- Automatización
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías que uso
+- Python
+- Pandas
+- Git
+- SQL
+
+## Proyectos
+En mis repositorios puedes encontrar algunos proyectos académicos donde practico programación, análisis de datos y desarrollo de scripts.
+
+## Contacto
+Correo: jorge.canalesgrdn@gmail.com
